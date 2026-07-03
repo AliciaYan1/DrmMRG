@@ -1,9 +1,9 @@
 <div align=center>
   
-# DrmMRG: Dynamic Resolution Modeling for Enhancing Chest X-ray Report Generation
+# DrmCXR: Dynamic Resolution Modeling for Enhancing Chest X-ray Report Generation
 </div>
 
-This repository contains the PyTorch implementation of '[***DrmMRG: Dynamic Resolution Modeling for Enhancing Chest X-ray Report Generation***]'.
+This repository contains the PyTorch implementation of '[***DrmCXR: Dynamic Resolution Modeling for Enhancing Chest X-ray Report Generation***]'.
 
 
 <div align=center>
