@@ -93,7 +93,7 @@ Conclusions: Our method effectively enhances the representation of key regions a
 </div>
 
 <div align=center>
-<img src="img/result_Q.jpg.jpg" width="90%">
+<img src="img/result_Q.jpg" width="90%">
 </div>
 
 ## 5. Code Usage
