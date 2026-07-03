@@ -63,7 +63,6 @@ Conclusions: Our method effectively enhances the representation of key regions a
       <th>F1-score</th>
     </tr>
   </thead>
-
   <tbody>
     <tr>
       <td>MIMIC-CXR</td>
@@ -77,7 +76,6 @@ Conclusions: Our method effectively enhances the representation of key regions a
       <td>0.294</td>
       <td>0.349</td>
     </tr>
-
     <tr>
       <td>Chest-ImaGenome</td>
       <td>Ours-Region-3</td>
@@ -95,7 +93,7 @@ Conclusions: Our method effectively enhances the representation of key regions a
 </div>
 
 <div align=center>
-<img src="img/result_Q.jpg.png" width="90%">
+<img src="img/result_Q.jpg.jpg" width="90%">
 </div>
 
 ## 5. Code Usage
