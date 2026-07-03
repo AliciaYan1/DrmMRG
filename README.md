@@ -1,9 +1,9 @@
 <div align=center>
   
-# DrmCXR: Dynamic Resolution Modeling for Enhancing Chest X-ray Report Generation
+# DrmCRG: Dynamic Resolution Modeling for Enhancing Chest X-ray Report Generation
 </div>
 
-This repository contains the PyTorch implementation of '[***DrmCXR: Dynamic Resolution Modeling for Enhancing Chest X-ray Report Generation***]'.
+This repository contains the PyTorch implementation of '[***DrmCRG: Dynamic Resolution Modeling for Enhancing Chest X-ray Report Generation***]'.
 
 
 <div align=center>
@@ -35,10 +35,10 @@ This repository contains the PyTorch implementation of '[***DrmCXR: Dynamic Reso
  
 ## 3. Introduction
 
-Background and Objective: Region-level image-text alignment is essential to improving the accuracy and clinical relevance of the generated content in medical report generation. Clinicians typically employ a resolution-adaptive visual strategy, focusing on suspicious or critical lesion areas with high resolution while processing background or normal areas at lower resolution. This strategy markedly improves diagnostic efficiency and enhances sensitivity in anomaly detection. However, existing large multimodal models generally rely on fixed-resolution image encoding frameworks and lack adaptive resolution modeling for key regions. This limits their ability to capture critical abnormalities. 
-Methods: To address this issue, this paper proposes an innovative model called DrmMRG. DrmMRG simulates the clinicians' resolution-adaptive visual attention through dynamic resolution modeling. The random multi-view construction and embedding module constructs multi-scale nested views and aligns them to generate image representations. The fine-grained vision-language alignment and control mechanism employs a report generation decoder integrated with control words to overcome issues in pre-trained models of template-like generation and omission of rare information in medical scenarios. The adaptive multitask referencing mechanism selects resolution combinations based on the specific medical task to focus on critical lesions while suppressing the redundant background. Ultimately, the model generates high-quality reports that accurately capture global structural abnormalities while focusing on lesions in key anatomical regions.
-Results: Experimental results demonstrate that DrmMRG achieves improved region-level report generation on Chest ImaGenome, with ROUGE-L and BLEU-4 scores of 0.400 and 0.142 respectively, and its clinical-efficacy F1 exceeds the region-level baseline CLALA-Net. On MIMIC-CXR, its global-report metrics remain comparable to those of mainstream methods.
-Conclusions: Our method effectively enhances the representation of key regions and improves semantic consistency.
+Background and Objective: Region-level image-text alignment is essential to improving the accuracy and clinical relevance of the generated content in medical report generation. Clinicians typically employ a resolution-adaptive visual strategy, focusing on suspicious or critical lesion areas with high resolution while processing background or normal areas at lower resolution. This strategy markedly improves diagnostic efficiency and enhances sensitivity in anomaly detection. However, existing large multimodal models generally rely on fixed-resolution image encoding frameworks and lack adaptive resolution modeling for key regions. This limits their ability to capture critical abnormalities. <br>
+Methods: To address this issue, this paper proposes an innovative model called DrmMRG. DrmMRG simulates the clinicians' resolution-adaptive visual attention through dynamic resolution modeling. The random multi-view construction and embedding module constructs multi-scale nested views and aligns them to generate image representations. The fine-grained vision-language alignment and control mechanism employs a report generation decoder integrated with control words to overcome issues in pre-trained models of template-like generation and omission of rare information in medical scenarios. The adaptive multitask referencing mechanism selects resolution combinations based on the specific medical task to focus on critical lesions while suppressing the redundant background. Ultimately, the model generates high-quality reports that accurately capture global structural abnormalities while focusing on lesions in key anatomical regions.<br>
+Results: Experimental results demonstrate that DrmMRG achieves improved region-level report generation on Chest ImaGenome, with ROUGE-L and BLEU-4 scores of 0.400 and 0.142 respectively, and its clinical-efficacy F1 exceeds the region-level baseline CLALA-Net. On MIMIC-CXR, its global-report metrics remain comparable to those of mainstream methods.<br>
+Conclusions: Our method effectively enhances the representation of key regions and improves semantic consistency.<br>
 
 
 ## 4. Results
