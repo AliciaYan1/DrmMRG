@@ -43,13 +43,59 @@ Conclusions: Our method effectively enhances the representation of key regions a
 
 ## 4. Results
 
+<div align="center">
+<table border="1" cellspacing="0" cellpadding="6" style="border-collapse: collapse; text-align: center;">
+  <thead>
+    <tr>
+      <th rowspan="2">Datasets</th>
+      <th rowspan="2">Methods</th>
+      <th rowspan="2">Year</th>
+      <th colspan="4">NLG</th>
+      <th colspan="3">CE</th>
+    </tr>
+    <tr>
+      <th>BLEU-4</th>
+      <th>ROUGE-L</th>
+      <th>METEOR</th>
+      <th>CIDEr</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>F1-score</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>MIMIC-CXR</td>
+      <td>Ours-Global-4</td>
+      <td>-</td>
+      <td>0.112</td>
+      <td>0.284</td>
+      <td>0.135</td>
+      <td>0.113</td>
+      <td>0.418</td>
+      <td>0.294</td>
+      <td>0.349</td>
+    </tr>
+
+    <tr>
+      <td>Chest-ImaGenome</td>
+      <td>Ours-Region-3</td>
+      <td>-</td>
+      <td><strong>0.142</strong></td>
+      <td><strong>0.400</strong></td>
+      <td><strong>0.157</strong></td>
+      <td><strong>0.151</strong></td>
+      <td><strong>0.598</strong></td>
+      <td><strong>0.480</strong></td>
+      <td><strong>0.531</strong></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
 <div align=center>
-| Datasets | Methods | Year | BLEU-4 | ROUGE-L | METEOR | CIDEr | Precision | Recall | F1-score |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| MIMIC-CXR | Ours-Global-4 | - | 0.112 | 0.284 | 0.135 | 0.113 | 0.418 | 0.294 | 0.349 |
-| Chest-ImaGenome | Ours-Region-3 | - | **0.142** | **0.400** | **0.157** | **0.151** | **0.598** | **0.480** | **0.531** |
-
-
+<img src="img/result_Q.jpg.png" width="90%">
 </div>
 
 ## 5. Code Usage
